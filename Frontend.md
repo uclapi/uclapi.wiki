@@ -1,4 +1,4 @@
-# Front End Development Guide
+# Frontend Development Guide
 
 This will run you through getting set up to contribute to the front end code.
 
