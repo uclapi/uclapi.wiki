@@ -38,5 +38,12 @@ It is set up like this:
 Then when writing the URL for any static files prepend that data to it.
 ## Dashboard
 
-The dashboard allows users to view and manage their apps that use the API. Currently it only consists of a list of apps. The AppList component stores all the state of the apps and maps each app to an App component. As this is the one source of truth when part of the app is updated the new data should be sent from the App component back up to the AppList component. This is done using the updateApp function defined in AppList which is then passed to each App as a prop.
+The dashboard allows users to view and manage their apps that use the API. Currently it consists of a list of apps and some basic information about the user.
+
+### State
+
+ The AppList component stores all the state of the apps and maps each app to an App component. As this is the one source of truth when part of the app is updated the new data should be sent from the App component back up to the AppList component. This is done using the updateApp function defined in AppList which is then passed to each App as a prop.
+
 # Sass
+
+The styling is made using sass. As with the react there are the pages and components folders for the sass files that correspond to the react components. There is also an includes folder that has helpers and the common css settings that should be applied to every page.
