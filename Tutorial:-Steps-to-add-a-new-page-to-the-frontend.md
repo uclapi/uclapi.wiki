@@ -7,13 +7,13 @@ It must be put in the `uclapi/frontend/src/react/pages` directory and end with t
 ### 2. Create a corresponding sass file
 This file must have the same name as the react file and a .scss extension. It must be put in the `uclapi/frontend/src/sass/pages` directory.
 
-### 3. Specify which Django app the page is for
+### 3. Specify which Django app the page is for
 Because each Django app has its own statics folder we need to tell gulp where to output the compiled js and css for each page. To do this edit `uclapi/frontend/gulp/tasks/fileModules.json`. If you have a Django app called newApp and the new page is called newPage.jsx add a new key value pair to the JSON file like so: `"newPage":"newApp"`.
 
-### 4. Create a Django template
+### 4. Create a Django template
 Routing is handled by Django so we need to create a Django template for our page. The easiest thing to do is to copy `uclapi/backend/uclapi/dashboard/templates/getStarted.html` to the templates folder of your Django app then change the css and js imports to the name of your page.
 
-### 5. Add a view to Django
+### 5. Add a view to Django
 Here is an example of a basic view. Add it to the views.py of your Django app then expand as needed:
 ```python
 @ensure_csrf_cookie
