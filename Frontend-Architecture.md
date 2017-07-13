@@ -61,17 +61,16 @@ This file should be included into the main sass file for every page. This sets t
 A collection of common css classes and mixins that are commonly used on all pages in the frontend.
 
 ### Classes
-* Responsive resizing for material-UI
-* .center - Center text in element.
-* .pad - Add padding to top and bottom of an element.
-* .card - Class to look like material-UI card. Legacy class.
-* .button-error - A red button with white text. Must be used in conjunction with pure-button class.
-* .button-primary-inverted - A white button with blue text. Must be used in conjunction with pure-button class.
-* .flexCentre - Center element within its parent element using flex box.
-* .flexTopRight - Place element at top right of its parent element.
-* .tooltip - A child span element of this element will appear as a tooltip on mouse hover.
-* .Modal - Responsive styling for modal element.
-* .Overlay - Overlay style for modal.
-* .roundButton - A circular button.
-* .well - A bootstrap style well.
-* .padded - Add margin to all sides of an element.
+* **.center** - Center text in element.
+* **.pad** - Add padding to top and bottom of an element.
+* **.card** - Class to look like material-UI card. Legacy class.
+* **.button-error** - A red button with white text. Must be used in conjunction with pure-button class.
+* **.button-primary-inverted** - A white button with blue text. Must be used in conjunction with pure-button class.
+* **.flexCentre** - Center element within its parent element using flex box.
+* **.flexTopRight** - Place element at top right of its parent element.
+* **.tooltip** - A child span element of this element will appear as a tooltip on mouse hover.
+* **.Modal** - Responsive styling for modal element.
+* **.Overlay** - Overlay style for modal.
+* **.roundButton** - A circular button.
+* **.well** - A bootstrap style well.
+* **.padded** - Add margin to all sides of an element.
