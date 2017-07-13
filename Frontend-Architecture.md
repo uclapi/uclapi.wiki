@@ -12,7 +12,7 @@ In the interest of keeping the look and feel of all the pages the same and not r
 Connecting the react code to Django requires some setup. Routing is handled by Django and a route is associated with a Django template. The template should load the javascript files containing the react code. The template should have at least one div for the react app to mount to. To pass data from Django to react you need to pass data using the Django template. 
 In your view you need to put your data in a dictionary then encode it as a JSON string before adding it to the template like so:
 ```python
-initial_data = json.dumps(user_meta, cls=DjangoJSONEncoder)
+initial_data = json.dumps(data, cls=DjangoJSONEncoder)
 return render(request, 'template.html', {
     'initial_data': initial_data
 })
