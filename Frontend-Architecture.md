@@ -44,6 +44,34 @@ The dashboard allows users to view and manage their apps that use the API. Curre
 
  The AppList component stores all the state of the apps and maps each app to an App component. As this is the one source of truth when part of the app is updated the new data should be sent from the App component back up to the AppList component. This is done using the updateApp function defined in AppList which is then passed to each App as a prop.
 
+### Displaying Errors
+
+To display errors that may occur during AJAX requests in the app to users there is one way to do this to consistently set the error and have it cleared later. This is the setErrorMessage method in the App class. This takes a error message string and will display it at the bottom of the app card. The error is then cleared after 5 seconds.
+
 # Sass
 
 The styling is made using sass. As with the react there are the pages and components folders for the sass files that correspond to the react components. There is also an includes folder that has helpers and the common css settings that should be applied to every page.
+
+## common.scss
+
+This file should be included into the main sass file for every page. This sets the basic style for each page such as font, background colour etc. It also includes the helpers sass file so this does not need to be included again.
+
+## helpers.scss
+
+A collection of common css classes and mixins that are commonly used on all pages in the frontend.
+
+### Classes
+* Responsive resizing for material-UI
+* .center - Center text in element.
+* .pad - Add padding to top and bottom of an element.
+* .card - Class to look like material-UI card. Legacy class.
+* .button-error - A red button with white text. Must be used in conjunction with pure-button class.
+* .button-primary-inverted - A white button with blue text. Must be used in conjunction with pure-button class.
+* .flexCentre - Center element within its parent element using flex box.
+* .flexTopRight - Place element at top right of its parent element.
+* .tooltip - A child span element of this element will appear as a tooltip on mouse hover.
+* .Modal - Responsive styling for modal element.
+* .Overlay - Overlay style for modal.
+* .roundButton - A circular button.
+* .well - A bootstrap style well.
+* .padded - Add margin to all sides of an element.
