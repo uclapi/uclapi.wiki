@@ -79,4 +79,4 @@ A collection of common css classes and mixins that are commonly used on all page
 
 * **border-radius** - Applies the border radius property for every browser.
 * **boxShadow** - Can apply one of 5 different levels of shadow to an element. Equivalent to material design shadow levels.
-* **inShadow - Can apply 1 of 5 levels of inside shadow to an element.
+* **inShadow** - Can apply 1 of 5 levels of inside shadow to an element.
