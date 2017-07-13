@@ -74,3 +74,9 @@ A collection of common css classes and mixins that are commonly used on all page
 * **.roundButton** - A circular button.
 * **.well** - A bootstrap style well.
 * **.padded** - Add margin to all sides of an element.
+
+### Mixins
+
+* **border-radius** - Applies the border radius property for every browser.
+* **boxShadow** - Can apply one of 5 different levels of shadow to an element. Equivalent to material design shadow levels.
+* **inShadow - Can apply 1 of 5 levels of inside shadow to an element.
