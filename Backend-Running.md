@@ -1,3 +1,5 @@
+##Requirements
+As well as having installed the Backend, you must have built the Frontend
 ## Running the API Locally
 Running the API locally requires two shells open: one for Fake Shibboleth and one for the API.
 **Note that API requests can only ever work if you are within the UCL network and have database access credentials.**
