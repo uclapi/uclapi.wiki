@@ -3,4 +3,8 @@
 * [[Installation | Backend-Installation]]
 * [[Running It | Backend-Running]]
 * [[Architecture | Backend-Architecture]]
-# [Frontend Info](Frontend)
+## [[Frontend | Frontend]]
+* [[Installation | Frontend-Installation]]
+* [[Build Process | Frontend-Build-Process]]
+* [[Architecture | Frontend-Architecture]]
+* [[Adding a page | Tutorial:-Steps-to-add-a-new-page-to-the-frontend]]
