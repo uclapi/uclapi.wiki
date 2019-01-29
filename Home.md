@@ -1,7 +1,5 @@
 # Welcome to the uclapi wiki!
-# [Backend Info](Backend)
-## Contents
-
+## * [[Backend Info | Backend]]
 * [[Installation | Backend-Installation]]
 * [[Running It | Backend-Running]]
 * [[Architecture | Backend-Architecture]]
